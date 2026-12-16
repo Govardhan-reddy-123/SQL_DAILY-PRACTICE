@@ -37,7 +37,7 @@ SQL_DAILY-PRACTICE/
 ## 🛠️ Technology
 
 - Microsoft SQL Server (MS SQL)
-- SQL
+- mySQL
 - `.sql` file format
 
 ## 📌 Daily Practice Format
