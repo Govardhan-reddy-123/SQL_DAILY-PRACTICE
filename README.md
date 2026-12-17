@@ -15,8 +15,8 @@ This repository documents my continuous progress in SQL through practical exerci
 
 | Level | Status |
 |---|---|
-| Beginner | 🟢 In Progress |
-| Intermediate | ⏳ Upcoming |
+| Beginner | completed |
+| Intermediate | 🟢 In Progress  |
 | Advanced | ⏳ Upcoming |
 
 ## 📂 Repository Structure
